@@ -1,11 +1,1 @@
-# MakeCode
-built
-node_modules
-yotta_modules
-yotta_targets
-pxt_modules
-_site
-*.db
-*.tgz
-.header.json
-.simstate.json
+Nothing needs to be added to .gitignore since only a source file (`game.html`) was added, which is not a build artifact, dependency, or temporary file.
